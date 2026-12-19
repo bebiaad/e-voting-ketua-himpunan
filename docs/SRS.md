@@ -30,7 +30,7 @@ Compare integer counts before formatting. The table defines independent conditio
 
 ## Worked examples
 
-These are the four supplied acceptance cases. They have **not been run in the app**.
+The four supplied acceptance cases have [observations from Flutter tests](../README.md#observed-flutter-test-results).
 
 | Case | Given and action | Expected observation | Requirements |
 | --- | --- | --- | --- |
